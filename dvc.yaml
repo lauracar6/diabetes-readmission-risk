@@ -1,0 +1,8 @@
+stages:
+  clean:
+    cmd: python src/data/clean.py
+    deps:
+    - data/raw/diabetic_data.csv
+    - src/data/clean.py
+    outs:
+    - data/processed/diabetes_clean.csv

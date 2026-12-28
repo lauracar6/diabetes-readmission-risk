@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  clean:
+    cmd: python src/data/clean.py
+    deps:
+    - path: data/raw/diabetic_data.csv
+      hash: md5
+      md5: 502f0cc004e4cf71536ec2e61596e42f
+      size: 19159383
+    - path: src/data/clean.py
+      hash: md5
+      md5: 1646b501a42276887f42b3f18fd3aeb7
+      size: 1755
+    outs:
+    - path: data/processed/diabetes_clean.csv
+      hash: md5
+      md5: dcecb7e5630a9e81af4c5528ae78ffe1
+      size: 17915736
