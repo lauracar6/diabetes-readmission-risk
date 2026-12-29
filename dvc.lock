@@ -16,3 +16,23 @@ stages:
       hash: md5
       md5: dcecb7e5630a9e81af4c5528ae78ffe1
       size: 17915736
+  split:
+    cmd: python src/data/split.py
+    deps:
+    - path: data/processed/diabetes_clean.csv
+      hash: md5
+      md5: dcecb7e5630a9e81af4c5528ae78ffe1
+      size: 17915736
+    - path: src/data/split.py
+      hash: md5
+      md5: 8b9da51db8f6a16964dc73f333728b97
+      size: 1180
+    outs:
+    - path: data/processed/test.csv
+      hash: md5
+      md5: 44bb716b2fee5181da027961d0344786
+      size: 3585792
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 0c1c2f8ba6c7fd251a5c6b2120b66d2a
+      size: 14330578
