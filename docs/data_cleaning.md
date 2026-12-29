@@ -48,6 +48,7 @@ Prever, no momento da alta, o risco de readmissão em menos de 30 dias.
 
 ## Resultado
 - **Dados limpos:** **[99316]** internamentos, **[46]** colunas
+- **Doentes únicos:** **[69977]**
 - **Proporção de readmissões:** **[0,1138 ou ~ 11 em cada 100 pacientes]**
 - **Código:** `src/data/clean.py`
 - **Reprodutibilidade:** stage `clean` no DVC (`dvc repro`)
